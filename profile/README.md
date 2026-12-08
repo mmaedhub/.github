@@ -27,8 +27,8 @@ at the farm-gate in the face of rapidly changing environmental and market scope.
 
 ### Projects
 
-MMaED maintains 4 statistical software solutions in the form of `R` packages: 
-- [pedicure](https://github.com/mmaedhub/pedicure) - tools for plant
+MMaED maintains 4 statistical software applications in the form of `R` packages: 
+- [pedicure](https://github.com/mmaedhub/pedicure-bin) - tools for plant
   and animal pedigrees
 - [odw](https://github.com/mmaedhub/odw-bin) - optimal design of categorical experiments 
 - [dwreml](https://github.com/mmaedhub/dwreml-bin) - REML estimation of variance components
